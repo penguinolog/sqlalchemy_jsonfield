@@ -147,9 +147,9 @@ class SQLIteTests(unittest.TestCase):
                 )
             self.session.commit()
 
-        dict_record = self.session.query(ExampleTable).filter(ExampleTable.row_name == "dict_literal").first()
+        dict_record = self.session.query(ExampleTable).filter(ExampleTable.row_name == "dict_literal").one()
 
-        str_record = self.session.query(ExampleTable).filter(ExampleTable.row_name == "str_literal").first()
+        str_record = self.session.query(ExampleTable).filter(ExampleTable.row_name == "str_literal").one()
 
         self.assertEqual(dict_record.json_record, test_dict)
 
