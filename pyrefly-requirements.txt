@@ -1,1 +1,1 @@
-pyrefly==1.5.0
+pyrefly==1.5.2
